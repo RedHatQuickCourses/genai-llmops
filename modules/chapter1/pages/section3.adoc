@@ -13,7 +13,7 @@ GuideLLM captures several critical metrics. Here are the most important ones:
 * **Inter-Token Latency (ITL)**: The time between subsequent tokens in a response. This affects the smoothness of streaming. (Measured in ms: mean, median, p99).
 * **Request latency**: Total end-to-end time for a request. (Measured in ms: mean, median, p99).
 
-See the complete https://github.com/neuralmagic/guidellm/blob/main/docs/metrics.md[metrics documentation^].
+See the complete https://github.com/vllm-project/guidellm/blob/main/docs/en/guides/metrics.md[metrics documentation^].
 
 === 3.2 Reading the Output File
 
